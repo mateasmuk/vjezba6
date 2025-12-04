@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Vježba 6</title>
+	<style>
+		body {
+			background-color: gray;
+		}
+		header {
+			background: black;
+			color: white;
+			padding: 20px;
+			text-align: center;
+		}
+		.slike img {
+			width: 100%;
+			height: auto;
+			display: block;
+		}
+		.glavno {
+			display: flex;
+			gap: 20px;
+			padding: 20px;
+		}
+		.lijevo{
+			width: 60%;
+		}
+		.desno {
+			width: 40%;
+		}
+		.desno iframe {
+			width: 100%;
+			height: 250px;
+			border: none;
+		}
+		.link a {
+			display: block;
+			padding: 10px;
+			width: 20%;
+			border-radius: 5px;
+			text-decoration: none;
+			color: white;
+			margin-bottom: 10px;
+		}
+		.mclaren {
+			background-color: orange;
+		}
+		.mercedes {
+			background-color: #00d2be;
+		}
+		.redbull {
+			background-color: darkblue;
+		}
+		.ferrari {
+			background-color: darkred;
+		}
+
+		.link a:hover {
+			filter: brightness(1.20);
+			cursor: pointer;
+		}
+		@media (max-width: 700px) {
+			.glavno {
+				display: block;
+			}
+			.lijevo .desno {
+				width: 100%;
+			}
+		}
+	</style>
+</head>
+<body>
+<header>
+	<h1>Formula 1 - timovi</h1>
+</header>
+<div class="slike">
+	<img src="slike/bolid.jpg">
+</div>
+<div class="glavno">
+	<div class="lijevo">
+		<h2>Top 4 tima (2025)</h2>
+		<p>Osnovne informacije o timovima</p>
+		<ol class="link">
+			<li><a href="https://www.formula1.com/en/teams/mclaren" class="mclaren">McLaren</a></li>
+			<li><a href="https://www.formula1.com/en/teams/mercedes" class="mercedes">Mercedes</a></li>
+			<li><a href="https://www.formula1.com/en/teams/red-bull-racing" class="redbull">Red Bull Racing</a></li>
+			<li><a href="https://www.formula1.com/en/teams/ferrari" class="ferrari">Ferrari</a></li>
+		</ol>
+	</div>
+	<div class="desno">
+		<h2>Onboard video (L.Norris/Monaco/2025)</h2>
+		<iframe width="560" height="315" src="https://www.youtube.com/embed/_5Lr6fDIZG8?si=AkwVcTcFQzvSUq6J" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+	</div>
+</div>
+<div class="lijevo">
+	<h2>Dokument - strateški plan</h2>
+	<object data="slike/Formula1-StrategicPlan.pdf" type="application/pdf" width="400" height="250"> </object>
+</div>
+</body>
+</html>
